@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+generated/
+alice_rabbit_hole_*.png
+tmp_*.json
+*_log*.txt
+curl_*.txt
+model_validation_result.txt
+manual_test_input.txt
